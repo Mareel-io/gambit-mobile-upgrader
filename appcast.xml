@@ -5,21 +5,21 @@
     <!-- One item per OS: the upgrader package only reads the last enclosure in
          an item, so android and ios must be separate items. -->
     <item>
-      <title>Version 3.8.13</title>
+      <title>Version 3.9.0</title>
       <description>Bug fixes and performance improvements.</description>
-      <pubDate>Mon, 30 Nov 2026 08:50:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 08:45:43 +0000</pubDate>
       <enclosure
         url="https://play.google.com/store/apps/details?id=com.empo.mareel"
-        sparkle:version="3.8.13"
+        sparkle:version="3.9.0"
         sparkle:os="android" />
     </item>
     <item>
-      <title>Version 3.8.13</title>
+      <title>Version 3.9.0</title>
       <description>Bug fixes and performance improvements.</description>
-      <pubDate>Mon, 30 Nov 2026 08:50:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 08:45:43 +0000</pubDate>
       <enclosure
         url="https://apps.apple.com/app/gambit-gaming-vpn/id1643095048"
-        sparkle:version="3.8.13"
+        sparkle:version="3.9.0"
         sparkle:os="ios" />
     </item>
   </channel>
